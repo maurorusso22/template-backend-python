@@ -192,7 +192,7 @@ jobs:
       # entries in .trivyignore are respected for the SARIF but ignored for
       # the exit-code check. We bypass that by calling the CLI ourselves.
       - name: Install Trivy
-        uses: aquasecurity/setup-trivy@v0.2.6
+        uses: aquasecurity/setup-trivy@v0.3.1
         with:
           version: v0.69.3
 
