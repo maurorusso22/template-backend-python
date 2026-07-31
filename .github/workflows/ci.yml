@@ -125,7 +125,7 @@ jobs:
         # upload failures when the scan was skipped and no SARIF was produced.
         # !cancelled() skips cleanly on workflow cancellation.
         if: ${{ !cancelled() && !env.ACT && hashFiles('hadolint-results.sarif') != '' }}
-        uses: github/codeql-action/upload-sarif@v4
+        uses: github/codeql-action/upload-sarif@v4.37.3
         with:
           sarif_file: hadolint-results.sarif
           category: hadolint
@@ -148,7 +148,7 @@ jobs:
         # upload failures when the scan was skipped and no SARIF was produced.
         # !cancelled() skips cleanly on workflow cancellation.
         if: ${{ !cancelled() && !env.ACT && hashFiles('trivy-config-results.sarif') != '' }}
-        uses: github/codeql-action/upload-sarif@v4
+        uses: github/codeql-action/upload-sarif@v4.37.3
         with:
           sarif_file: trivy-config-results.sarif
           category: trivy-config
@@ -223,7 +223,7 @@ jobs:
         # failures when the scan was skipped and no SARIF was produced.
         # !cancelled() skips cleanly on workflow cancellation.
         if: ${{ !cancelled() && !env.ACT && hashFiles('trivy-image-results.sarif') != '' }}
-        uses: github/codeql-action/upload-sarif@v4
+        uses: github/codeql-action/upload-sarif@v4.37.3
         with:
           sarif_file: trivy-image-results.sarif
           category: trivy-image
